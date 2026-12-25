@@ -1,5 +1,5 @@
-Dorsale : règles, carte découpée, unités en 3D, bâtiments, icônes et textes sont des créations originales.
-Relief et contours : Natural Earth (domaine public). Photos des unités : domaine public, auteurs cités dans le jeu (Menu, Réglages).
+Dorsale : règles, carte découpée, routes, troupes, bâtiments, icônes et textes sont des créations originales.
+Contours : Natural Earth (domaine public). Photos des unités : domaine public, auteurs cités dans le jeu (Menu, Réglages).
 
 ===== Drapeaux : flag-icons =====
 The MIT License (MIT)
